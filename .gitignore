@@ -1,0 +1,17 @@
+# 敏感信息
+.env
+.env.*
+*.key
+secrets/
+
+# 大文件 / 生成物（发 Release 或本地保存）
+output/manufacturing/iBOM_*.html
+output/manufacturing/*.step
+*.ibom.html
+node_modules/
+__pycache__/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
