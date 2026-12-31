@@ -1,4 +1,4 @@
-# sleep-monitor-ai-agent
+# 睡眠监测仪 AI 硬件开发 Agent
 
 `#嘉立创EDA AI生态热身赛`
 
@@ -22,7 +22,7 @@
 ## 仓库结构
 
 ```
-sleep-monitor-ai-agent/
+shuimian-jiance-ai/
 ├── README.md                      # 本文件
 ├── docs/
 │   ├── 目标验收表.md               # 立项目标 -> 验收方法 -> 状态
